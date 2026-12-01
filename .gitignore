@@ -1,0 +1,11 @@
+build/
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+*.idb
+.vs/
+.vscode/
+.DS_Store
+._*
