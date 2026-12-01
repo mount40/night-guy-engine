@@ -5,9 +5,9 @@ Handmade Hero: no third-party engine, no STL-heavy abstractions, just a
 platform layer, a game layer and a renderer, each kept thin enough to read
 in one sitting.
 
-**Status: work in progress.** The Windows path (Win32 + Direct3D 12) builds
-and runs. The Linux platform layer (X11 + GLX) is an earlier experiment and
-does not yet build against the current core.
+**Status:** the Windows path (Win32 + Direct3D 12) builds and runs. The Linux
+platform layer (X11 + GLX) is an earlier experiment and does not build against
+the current core.
 
 ## What is in it
 
@@ -33,8 +33,7 @@ The script compiles everything with `cl`, links against `d3d12.lib`,
 If you run it from a plain prompt instead, edit the `vcvars64.bat` path at
 the top of the script to match your Visual Studio install.
 
-`build.sh` is the matching script for the Linux layer and is kept for
-reference while that layer is brought back up to date.
+`build.sh` is the matching script for the Linux layer, kept for reference.
 
 ## Why
 
